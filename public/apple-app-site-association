@@ -1,0 +1,28 @@
+{
+  "webcredentials": {
+    "apps": [
+      "5NF9MQ7NE3.nz.co.westpac.mobilebanking",
+      "5NF9MQ7NE3.nz.co.westpac.mobilebanking.authenticationextension"
+    ]
+  },
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "5NF9MQ7NE3.nz.co.westpac.mobilebanking"
+        ],
+        "components": [
+          {
+            "/": "apps/open-banking/redirect",
+            "?": {
+              "oba_request": "?*"
+            }
+          },
+          {
+            "/": "apps/wone/redirect"
+          }
+        ]
+      }
+    ]
+  }
+}
